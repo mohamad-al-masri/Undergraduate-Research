@@ -1,0 +1,10 @@
+alert_id,source,raw_text,timestamp,metadata
+TC-01-SSH-BRUTEFORCE,SSH_log,2026-07-10T02:14:31 sshd: Failed password for invalid user admin from 203.0.113.45 port 51422 ssh2. Authentication failure. 12 failed attempts in 3 minutes. user=admin,2026-07-10T02:14:31,{}
+TC-02-PHISHING,email_gateway,Phishing alert: message from spoofed sender billing@secure-paypa1.xyz contains suspicious link requesting credential harvest of employee login details. Reported by user=jsmith,2026-07-10T09:02:11,{}
+TC-03-MALWARE,EDR,Malware detected: trojan identified in downloaded file. File hash: 5d41402abc4b2a76b9719d911017c592 flagged as ransomware by signature engine. user=finance01,2026-07-10T14:47:02,{}
+TC-04-POWERSHELL,EDR,Suspicious PowerShell execution detected. command=powershell.exe -enc JABzAGUAcgB2AGUAcgA= -EncodedCommand Invoke-Expression used to download remote payload. user=svc_backup,2026-07-10T22:10:55,{}
+TC-05-IMPOSSIBLE-TRAVEL,identity_provider,"Impossible travel detected for user=rlee: login from unusual location. Geolocation anomaly: previous login 40 minutes earlier from a location 9,000km away. ip_addresses 198.51.100.23 and 203.0.113.9",2026-07-11T03:22:40,{}
+TC-06-DATA-EXFILTRATION,DLP,Data exfiltration alert: large outbound transfer of 4.2GB detected from host to external IP 198.51.100.77. Unusual upload volume for user=contractor02 outside business hours.,2026-07-11T23:58:19,{}
+TC-07-PRIVILEGE-ESCALATION,EDR,Privilege escalation detected: user=tempuser added to administrators group via sudo command=usermod -aG sudo tempuser without change request record.,2026-07-12T11:05:00,{}
+TC-08-SUSPICIOUS-DNS,DNS_log,"Suspicious domain queried repeatedly: xj29fbqz.ru resembling DGA output, consistent with beaconing behaviour. ip_addresses 203.0.113.201",2026-07-12T16:40:03,{}
+TC-09-AMBIGUOUS-EDGE-CASE,generic_log,Unusual activity reported. No further details available.,2026-07-13T05:00:00,{}
