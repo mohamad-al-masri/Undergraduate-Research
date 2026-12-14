@@ -1,0 +1,903 @@
+[
+  {
+    "final_report": {
+      "alert_id": "TC-01-SSH-BRUTEFORCE",
+      "incident_summary": "Ssh Bruteforce alert from SSH_log, severity: medium.",
+      "extracted_evidence": {
+        "ip_addresses": [
+          "203.0.113.45"
+        ],
+        "usernames": [
+          "admin"
+        ],
+        "domains": [],
+        "timestamps": [
+          "2026-07-10T02:14:31"
+        ],
+        "file_hashes": [],
+        "commands": []
+      },
+      "possible_incident_type": "ssh_bruteforce",
+      "severity_level": "medium",
+      "trust_score": 85.34,
+      "trust_breakdown": {
+        "evidence_quality": 100.0,
+        "agent_agreement": 100.0,
+        "pattern_match": 100.0,
+        "response_safety": 60.0,
+        "uncertainty_penalty": 8.66
+      },
+      "explanation": "Alert TC-01-SSH-BRUTEFORCE was classified as 'ssh_bruteforce' with an initial triage confidence of 1.0. 3 evidence item(s) were extracted, giving an evidence completeness score of 1.0. The Threat Analysis Agent mapped this to T1110 (Brute Force) with a match score of 1.0. Combining evidence quality, agent agreement, pattern match, and response safety, with a penalty of 8.66 applied for signal disagreement, the overall trust score is 85.34/100. The approval rule does not require human approval for these recommendations. No action is executed by the prototype.",
+      "recommended_actions": [
+        {
+          "action": "Block suspicious IP",
+          "risk_tier": "low",
+          "justification": "Repeated failed logins from a single source IP"
+        },
+        {
+          "action": "Force password reset",
+          "risk_tier": "medium",
+          "justification": "Targeted account may be compromised"
+        }
+      ],
+      "human_approval_required": false,
+      "approval_reason": "not applicable"
+    },
+    "intermediate_results": {
+      "triage": {
+        "alert_id": "TC-01-SSH-BRUTEFORCE",
+        "predicted_type": "ssh_bruteforce",
+        "initial_severity": "medium",
+        "triage_confidence": 1.0,
+        "matched_keywords": [
+          "failed password",
+          "authentication failure",
+          "ssh",
+          "invalid user"
+        ]
+      },
+      "evidence": {
+        "alert_id": "TC-01-SSH-BRUTEFORCE",
+        "extracted_evidence": {
+          "ip_addresses": [
+            "203.0.113.45"
+          ],
+          "usernames": [
+            "admin"
+          ],
+          "domains": [],
+          "timestamps": [
+            "2026-07-10T02:14:31"
+          ],
+          "file_hashes": [],
+          "commands": []
+        },
+        "evidence_completeness": 1.0
+      },
+      "threat_analysis": {
+        "alert_id": "TC-01-SSH-BRUTEFORCE",
+        "candidate_attack_types": [
+          {
+            "type": "ssh_bruteforce",
+            "mitre_technique": "T1110 (Brute Force)",
+            "match_score": 1.0
+          }
+        ],
+        "primary_classification": "ssh_bruteforce"
+      },
+      "response_recommendation": {
+        "alert_id": "TC-01-SSH-BRUTEFORCE",
+        "recommended_actions": [
+          {
+            "action": "Block suspicious IP",
+            "risk_tier": "low",
+            "justification": "Repeated failed logins from a single source IP"
+          },
+          {
+            "action": "Force password reset",
+            "risk_tier": "medium",
+            "justification": "Targeted account may be compromised"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "final_report": {
+      "alert_id": "TC-02-PHISHING",
+      "incident_summary": "Phishing alert from email_gateway, severity: medium.",
+      "extracted_evidence": {
+        "ip_addresses": [],
+        "usernames": [
+          "jsmith"
+        ],
+        "domains": [
+          "secure-paypa1.xyz"
+        ],
+        "timestamps": [
+          "2026-07-10T09:02:11"
+        ],
+        "file_hashes": [],
+        "commands": []
+      },
+      "possible_incident_type": "phishing",
+      "severity_level": "medium",
+      "trust_score": 100.0,
+      "trust_breakdown": {
+        "evidence_quality": 100.0,
+        "agent_agreement": 100.0,
+        "pattern_match": 100.0,
+        "response_safety": 100.0,
+        "uncertainty_penalty": 0.0
+      },
+      "explanation": "Alert TC-02-PHISHING was classified as 'phishing' with an initial triage confidence of 1.0. 3 evidence item(s) were extracted, giving an evidence completeness score of 1.0. The Threat Analysis Agent mapped this to T1566 (Phishing) with a match score of 1.0. Combining evidence quality, agent agreement, pattern match, and response safety, with a penalty of 0.0 applied for signal disagreement, the overall trust score is 100.0/100. The approval rule does not require human approval for these recommendations. No action is executed by the prototype.",
+      "recommended_actions": [
+        {
+          "action": "Block sender domain",
+          "risk_tier": "low",
+          "justification": "Sender domain associated with phishing indicators"
+        },
+        {
+          "action": "Notify analyst",
+          "risk_tier": "low",
+          "justification": "Requires human review of email content"
+        }
+      ],
+      "human_approval_required": false,
+      "approval_reason": "not applicable"
+    },
+    "intermediate_results": {
+      "triage": {
+        "alert_id": "TC-02-PHISHING",
+        "predicted_type": "phishing",
+        "initial_severity": "medium",
+        "triage_confidence": 1.0,
+        "matched_keywords": [
+          "phishing",
+          "suspicious link",
+          "credential harvest",
+          "spoofed sender"
+        ]
+      },
+      "evidence": {
+        "alert_id": "TC-02-PHISHING",
+        "extracted_evidence": {
+          "ip_addresses": [],
+          "usernames": [
+            "jsmith"
+          ],
+          "domains": [
+            "secure-paypa1.xyz"
+          ],
+          "timestamps": [
+            "2026-07-10T09:02:11"
+          ],
+          "file_hashes": [],
+          "commands": []
+        },
+        "evidence_completeness": 1.0
+      },
+      "threat_analysis": {
+        "alert_id": "TC-02-PHISHING",
+        "candidate_attack_types": [
+          {
+            "type": "phishing",
+            "mitre_technique": "T1566 (Phishing)",
+            "match_score": 1.0
+          }
+        ],
+        "primary_classification": "phishing"
+      },
+      "response_recommendation": {
+        "alert_id": "TC-02-PHISHING",
+        "recommended_actions": [
+          {
+            "action": "Block sender domain",
+            "risk_tier": "low",
+            "justification": "Sender domain associated with phishing indicators"
+          },
+          {
+            "action": "Notify analyst",
+            "risk_tier": "low",
+            "justification": "Requires human review of email content"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "final_report": {
+      "alert_id": "TC-03-MALWARE",
+      "incident_summary": "Malware alert from EDR, severity: high.",
+      "extracted_evidence": {
+        "ip_addresses": [],
+        "usernames": [
+          "finance01"
+        ],
+        "domains": [],
+        "timestamps": [
+          "2026-07-10T14:47:02"
+        ],
+        "file_hashes": [
+          "5d41402abc4b2a76b9719d911017c592"
+        ],
+        "commands": []
+      },
+      "possible_incident_type": "malware",
+      "severity_level": "high",
+      "trust_score": 60.67,
+      "trust_breakdown": {
+        "evidence_quality": 100.0,
+        "agent_agreement": 68.0,
+        "pattern_match": 76.0,
+        "response_safety": 20.0,
+        "uncertainty_penalty": 14.53
+      },
+      "explanation": "Alert TC-03-MALWARE was classified as 'malware' with an initial triage confidence of 0.6. 3 evidence item(s) were extracted, giving an evidence completeness score of 1.0. The Threat Analysis Agent mapped this to T1204 (User Execution (Malicious File)) with a match score of 0.76. Combining evidence quality, agent agreement, pattern match, and response safety, with a penalty of 14.53 applied for signal disagreement, the overall trust score is 60.67/100. Human approval is required: trust score below threshold and a high-risk action was recommended.",
+      "recommended_actions": [
+        {
+          "action": "Isolate host",
+          "risk_tier": "high",
+          "justification": "Malicious file detected; contain before spread"
+        },
+        {
+          "action": "Escalate to SOC team",
+          "risk_tier": "medium",
+          "justification": "Confirmed malware requires SOC-level triage"
+        }
+      ],
+      "human_approval_required": true,
+      "approval_reason": "trust score below threshold and a high-risk action was recommended"
+    },
+    "intermediate_results": {
+      "triage": {
+        "alert_id": "TC-03-MALWARE",
+        "predicted_type": "malware",
+        "initial_severity": "high",
+        "triage_confidence": 0.6,
+        "matched_keywords": [
+          "malware detected",
+          "trojan",
+          "ransomware"
+        ]
+      },
+      "evidence": {
+        "alert_id": "TC-03-MALWARE",
+        "extracted_evidence": {
+          "ip_addresses": [],
+          "usernames": [
+            "finance01"
+          ],
+          "domains": [],
+          "timestamps": [
+            "2026-07-10T14:47:02"
+          ],
+          "file_hashes": [
+            "5d41402abc4b2a76b9719d911017c592"
+          ],
+          "commands": []
+        },
+        "evidence_completeness": 1.0
+      },
+      "threat_analysis": {
+        "alert_id": "TC-03-MALWARE",
+        "candidate_attack_types": [
+          {
+            "type": "malware",
+            "mitre_technique": "T1204 (User Execution (Malicious File))",
+            "match_score": 0.76
+          }
+        ],
+        "primary_classification": "malware"
+      },
+      "response_recommendation": {
+        "alert_id": "TC-03-MALWARE",
+        "recommended_actions": [
+          {
+            "action": "Isolate host",
+            "risk_tier": "high",
+            "justification": "Malicious file detected; contain before spread"
+          },
+          {
+            "action": "Escalate to SOC team",
+            "risk_tier": "medium",
+            "justification": "Confirmed malware requires SOC-level triage"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "final_report": {
+      "alert_id": "TC-04-POWERSHELL",
+      "incident_summary": "Suspicious Powershell alert from EDR, severity: high.",
+      "extracted_evidence": {
+        "ip_addresses": [],
+        "usernames": [
+          "svc_backup"
+        ],
+        "domains": [],
+        "timestamps": [
+          "2026-07-10T22:10:55"
+        ],
+        "file_hashes": [],
+        "commands": [
+          "powershell.exe -enc JABzAGUAcgB2AGUAcgA= -EncodedCommand Invoke-Expression used to download remote payload. user=svc_backup"
+        ]
+      },
+      "possible_incident_type": "suspicious_powershell",
+      "severity_level": "high",
+      "trust_score": 70.68,
+      "trust_breakdown": {
+        "evidence_quality": 100.0,
+        "agent_agreement": 100.0,
+        "pattern_match": 100.0,
+        "response_safety": 20.0,
+        "uncertainty_penalty": 17.32
+      },
+      "explanation": "Alert TC-04-POWERSHELL was classified as 'suspicious_powershell' with an initial triage confidence of 1.0. 3 evidence item(s) were extracted, giving an evidence completeness score of 1.0. The Threat Analysis Agent mapped this to T1059.001 (Command and Scripting Interpreter: PowerShell) with a match score of 1.0. Combining evidence quality, agent agreement, pattern match, and response safety, with a penalty of 17.32 applied for signal disagreement, the overall trust score is 70.68/100. Human approval is required: a high-risk action was recommended.",
+      "recommended_actions": [
+        {
+          "action": "Isolate host",
+          "risk_tier": "high",
+          "justification": "Encoded/obfuscated command execution detected"
+        },
+        {
+          "action": "Review logs",
+          "risk_tier": "low",
+          "justification": "Determine scope of PowerShell activity"
+        }
+      ],
+      "human_approval_required": true,
+      "approval_reason": "a high-risk action was recommended"
+    },
+    "intermediate_results": {
+      "triage": {
+        "alert_id": "TC-04-POWERSHELL",
+        "predicted_type": "suspicious_powershell",
+        "initial_severity": "high",
+        "triage_confidence": 1.0,
+        "matched_keywords": [
+          "powershell",
+          "-enc",
+          "encodedcommand",
+          "invoke-expression"
+        ]
+      },
+      "evidence": {
+        "alert_id": "TC-04-POWERSHELL",
+        "extracted_evidence": {
+          "ip_addresses": [],
+          "usernames": [
+            "svc_backup"
+          ],
+          "domains": [],
+          "timestamps": [
+            "2026-07-10T22:10:55"
+          ],
+          "file_hashes": [],
+          "commands": [
+            "powershell.exe -enc JABzAGUAcgB2AGUAcgA= -EncodedCommand Invoke-Expression used to download remote payload. user=svc_backup"
+          ]
+        },
+        "evidence_completeness": 1.0
+      },
+      "threat_analysis": {
+        "alert_id": "TC-04-POWERSHELL",
+        "candidate_attack_types": [
+          {
+            "type": "suspicious_powershell",
+            "mitre_technique": "T1059.001 (Command and Scripting Interpreter: PowerShell)",
+            "match_score": 1.0
+          }
+        ],
+        "primary_classification": "suspicious_powershell"
+      },
+      "response_recommendation": {
+        "alert_id": "TC-04-POWERSHELL",
+        "recommended_actions": [
+          {
+            "action": "Isolate host",
+            "risk_tier": "high",
+            "justification": "Encoded/obfuscated command execution detected"
+          },
+          {
+            "action": "Review logs",
+            "risk_tier": "low",
+            "justification": "Determine scope of PowerShell activity"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "final_report": {
+      "alert_id": "TC-05-IMPOSSIBLE-TRAVEL",
+      "incident_summary": "Impossible Travel alert from identity_provider, severity: medium.",
+      "extracted_evidence": {
+        "ip_addresses": [
+          "198.51.100.23",
+          "203.0.113.9"
+        ],
+        "usernames": [
+          "rlee"
+        ],
+        "domains": [],
+        "timestamps": [
+          "2026-07-11T03:22:40"
+        ],
+        "file_hashes": [],
+        "commands": []
+      },
+      "possible_incident_type": "impossible_travel",
+      "severity_level": "medium",
+      "trust_score": 85.34,
+      "trust_breakdown": {
+        "evidence_quality": 100.0,
+        "agent_agreement": 100.0,
+        "pattern_match": 100.0,
+        "response_safety": 60.0,
+        "uncertainty_penalty": 8.66
+      },
+      "explanation": "Alert TC-05-IMPOSSIBLE-TRAVEL was classified as 'impossible_travel' with an initial triage confidence of 1.0. 4 evidence item(s) were extracted, giving an evidence completeness score of 1.0. The Threat Analysis Agent mapped this to T1078 (Valid Accounts (Anomalous Use)) with a match score of 1.0. Combining evidence quality, agent agreement, pattern match, and response safety, with a penalty of 8.66 applied for signal disagreement, the overall trust score is 85.34/100. The approval rule does not require human approval for these recommendations. No action is executed by the prototype.",
+      "recommended_actions": [
+        {
+          "action": "Force password reset",
+          "risk_tier": "medium",
+          "justification": "Account may be compromised via credential reuse"
+        },
+        {
+          "action": "Notify analyst",
+          "risk_tier": "low",
+          "justification": "Geographic anomaly requires human judgement"
+        }
+      ],
+      "human_approval_required": false,
+      "approval_reason": "not applicable"
+    },
+    "intermediate_results": {
+      "triage": {
+        "alert_id": "TC-05-IMPOSSIBLE-TRAVEL",
+        "predicted_type": "impossible_travel",
+        "initial_severity": "medium",
+        "triage_confidence": 1.0,
+        "matched_keywords": [
+          "impossible travel",
+          "geolocation anomaly",
+          "login from unusual location"
+        ]
+      },
+      "evidence": {
+        "alert_id": "TC-05-IMPOSSIBLE-TRAVEL",
+        "extracted_evidence": {
+          "ip_addresses": [
+            "198.51.100.23",
+            "203.0.113.9"
+          ],
+          "usernames": [
+            "rlee"
+          ],
+          "domains": [],
+          "timestamps": [
+            "2026-07-11T03:22:40"
+          ],
+          "file_hashes": [],
+          "commands": []
+        },
+        "evidence_completeness": 1.0
+      },
+      "threat_analysis": {
+        "alert_id": "TC-05-IMPOSSIBLE-TRAVEL",
+        "candidate_attack_types": [
+          {
+            "type": "impossible_travel",
+            "mitre_technique": "T1078 (Valid Accounts (Anomalous Use))",
+            "match_score": 1.0
+          }
+        ],
+        "primary_classification": "impossible_travel"
+      },
+      "response_recommendation": {
+        "alert_id": "TC-05-IMPOSSIBLE-TRAVEL",
+        "recommended_actions": [
+          {
+            "action": "Force password reset",
+            "risk_tier": "medium",
+            "justification": "Account may be compromised via credential reuse"
+          },
+          {
+            "action": "Notify analyst",
+            "risk_tier": "low",
+            "justification": "Geographic anomaly requires human judgement"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "final_report": {
+      "alert_id": "TC-06-DATA-EXFILTRATION",
+      "incident_summary": "Data Exfiltration alert from DLP, severity: critical.",
+      "extracted_evidence": {
+        "ip_addresses": [
+          "198.51.100.77"
+        ],
+        "usernames": [
+          "contractor02"
+        ],
+        "domains": [],
+        "timestamps": [
+          "2026-07-11T23:58:19"
+        ],
+        "file_hashes": [],
+        "commands": []
+      },
+      "possible_incident_type": "data_exfiltration",
+      "severity_level": "critical",
+      "trust_score": 70.68,
+      "trust_breakdown": {
+        "evidence_quality": 100.0,
+        "agent_agreement": 100.0,
+        "pattern_match": 100.0,
+        "response_safety": 20.0,
+        "uncertainty_penalty": 17.32
+      },
+      "explanation": "Alert TC-06-DATA-EXFILTRATION was classified as 'data_exfiltration' with an initial triage confidence of 1.0. 3 evidence item(s) were extracted, giving an evidence completeness score of 1.0. The Threat Analysis Agent mapped this to T1041 (Exfiltration Over C2 Channel) with a match score of 1.0. Combining evidence quality, agent agreement, pattern match, and response safety, with a penalty of 17.32 applied for signal disagreement, the overall trust score is 70.68/100. Human approval is required: a high-risk action was recommended.",
+      "recommended_actions": [
+        {
+          "action": "Isolate host",
+          "risk_tier": "high",
+          "justification": "Active outbound data transfer in progress"
+        },
+        {
+          "action": "Escalate to SOC team",
+          "risk_tier": "medium",
+          "justification": "Potential data breach requires immediate SOC response"
+        }
+      ],
+      "human_approval_required": true,
+      "approval_reason": "a high-risk action was recommended"
+    },
+    "intermediate_results": {
+      "triage": {
+        "alert_id": "TC-06-DATA-EXFILTRATION",
+        "predicted_type": "data_exfiltration",
+        "initial_severity": "critical",
+        "triage_confidence": 1.0,
+        "matched_keywords": [
+          "large outbound transfer",
+          "data exfiltration",
+          "unusual upload volume"
+        ]
+      },
+      "evidence": {
+        "alert_id": "TC-06-DATA-EXFILTRATION",
+        "extracted_evidence": {
+          "ip_addresses": [
+            "198.51.100.77"
+          ],
+          "usernames": [
+            "contractor02"
+          ],
+          "domains": [],
+          "timestamps": [
+            "2026-07-11T23:58:19"
+          ],
+          "file_hashes": [],
+          "commands": []
+        },
+        "evidence_completeness": 1.0
+      },
+      "threat_analysis": {
+        "alert_id": "TC-06-DATA-EXFILTRATION",
+        "candidate_attack_types": [
+          {
+            "type": "data_exfiltration",
+            "mitre_technique": "T1041 (Exfiltration Over C2 Channel)",
+            "match_score": 1.0
+          }
+        ],
+        "primary_classification": "data_exfiltration"
+      },
+      "response_recommendation": {
+        "alert_id": "TC-06-DATA-EXFILTRATION",
+        "recommended_actions": [
+          {
+            "action": "Isolate host",
+            "risk_tier": "high",
+            "justification": "Active outbound data transfer in progress"
+          },
+          {
+            "action": "Escalate to SOC team",
+            "risk_tier": "medium",
+            "justification": "Potential data breach requires immediate SOC response"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "final_report": {
+      "alert_id": "TC-07-PRIVILEGE-ESCALATION",
+      "incident_summary": "Privilege Escalation alert from EDR, severity: high.",
+      "extracted_evidence": {
+        "ip_addresses": [],
+        "usernames": [
+          "tempuser"
+        ],
+        "domains": [],
+        "timestamps": [
+          "2026-07-12T11:05:00"
+        ],
+        "file_hashes": [],
+        "commands": [
+          "usermod -aG sudo tempuser without change request record."
+        ]
+      },
+      "possible_incident_type": "privilege_escalation",
+      "severity_level": "high",
+      "trust_score": 64.75,
+      "trust_breakdown": {
+        "evidence_quality": 100.0,
+        "agent_agreement": 80.0,
+        "pattern_match": 85.0,
+        "response_safety": 20.0,
+        "uncertainty_penalty": 15.25
+      },
+      "explanation": "Alert TC-07-PRIVILEGE-ESCALATION was classified as 'privilege_escalation' with an initial triage confidence of 0.75. 3 evidence item(s) were extracted, giving an evidence completeness score of 1.0. The Threat Analysis Agent mapped this to T1068 (Exploitation for Privilege Escalation) with a match score of 0.85. Combining evidence quality, agent agreement, pattern match, and response safety, with a penalty of 15.25 applied for signal disagreement, the overall trust score is 64.75/100. Human approval is required: trust score below threshold and a high-risk action was recommended.",
+      "recommended_actions": [
+        {
+          "action": "Isolate host",
+          "risk_tier": "high",
+          "justification": "Unauthorised privilege change detected"
+        },
+        {
+          "action": "Escalate to SOC team",
+          "risk_tier": "medium",
+          "justification": "Privilege escalation requires urgent investigation"
+        }
+      ],
+      "human_approval_required": true,
+      "approval_reason": "trust score below threshold and a high-risk action was recommended"
+    },
+    "intermediate_results": {
+      "triage": {
+        "alert_id": "TC-07-PRIVILEGE-ESCALATION",
+        "predicted_type": "privilege_escalation",
+        "initial_severity": "high",
+        "triage_confidence": 0.75,
+        "matched_keywords": [
+          "privilege escalation",
+          "sudo",
+          "added to administrators"
+        ]
+      },
+      "evidence": {
+        "alert_id": "TC-07-PRIVILEGE-ESCALATION",
+        "extracted_evidence": {
+          "ip_addresses": [],
+          "usernames": [
+            "tempuser"
+          ],
+          "domains": [],
+          "timestamps": [
+            "2026-07-12T11:05:00"
+          ],
+          "file_hashes": [],
+          "commands": [
+            "usermod -aG sudo tempuser without change request record."
+          ]
+        },
+        "evidence_completeness": 1.0
+      },
+      "threat_analysis": {
+        "alert_id": "TC-07-PRIVILEGE-ESCALATION",
+        "candidate_attack_types": [
+          {
+            "type": "privilege_escalation",
+            "mitre_technique": "T1068 (Exploitation for Privilege Escalation)",
+            "match_score": 0.85
+          }
+        ],
+        "primary_classification": "privilege_escalation"
+      },
+      "response_recommendation": {
+        "alert_id": "TC-07-PRIVILEGE-ESCALATION",
+        "recommended_actions": [
+          {
+            "action": "Isolate host",
+            "risk_tier": "high",
+            "justification": "Unauthorised privilege change detected"
+          },
+          {
+            "action": "Escalate to SOC team",
+            "risk_tier": "medium",
+            "justification": "Privilege escalation requires urgent investigation"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "final_report": {
+      "alert_id": "TC-08-SUSPICIOUS-DNS",
+      "incident_summary": "Suspicious Dns alert from DNS_log, severity: medium.",
+      "extracted_evidence": {
+        "ip_addresses": [
+          "203.0.113.201"
+        ],
+        "usernames": [],
+        "domains": [
+          "xj29fbqz.ru"
+        ],
+        "timestamps": [
+          "2026-07-12T16:40:03"
+        ],
+        "file_hashes": [],
+        "commands": []
+      },
+      "possible_incident_type": "suspicious_dns",
+      "severity_level": "medium",
+      "trust_score": 87.54,
+      "trust_breakdown": {
+        "evidence_quality": 100.0,
+        "agent_agreement": 80.0,
+        "pattern_match": 85.0,
+        "response_safety": 100.0,
+        "uncertainty_penalty": 4.46
+      },
+      "explanation": "Alert TC-08-SUSPICIOUS-DNS was classified as 'suspicious_dns' with an initial triage confidence of 0.75. 3 evidence item(s) were extracted, giving an evidence completeness score of 1.0. The Threat Analysis Agent mapped this to T1071.004 (Application Layer Protocol: DNS) with a match score of 0.85. Combining evidence quality, agent agreement, pattern match, and response safety, with a penalty of 4.46 applied for signal disagreement, the overall trust score is 87.54/100. The approval rule does not require human approval for these recommendations. No action is executed by the prototype.",
+      "recommended_actions": [
+        {
+          "action": "Block suspicious IP",
+          "risk_tier": "low",
+          "justification": "Beaconing/DGA-like DNS pattern detected"
+        },
+        {
+          "action": "Review logs",
+          "risk_tier": "low",
+          "justification": "Confirm scope of DNS-based communication"
+        }
+      ],
+      "human_approval_required": false,
+      "approval_reason": "not applicable"
+    },
+    "intermediate_results": {
+      "triage": {
+        "alert_id": "TC-08-SUSPICIOUS-DNS",
+        "predicted_type": "suspicious_dns",
+        "initial_severity": "medium",
+        "triage_confidence": 0.75,
+        "matched_keywords": [
+          "suspicious domain",
+          "dga",
+          "beaconing"
+        ]
+      },
+      "evidence": {
+        "alert_id": "TC-08-SUSPICIOUS-DNS",
+        "extracted_evidence": {
+          "ip_addresses": [
+            "203.0.113.201"
+          ],
+          "usernames": [],
+          "domains": [
+            "xj29fbqz.ru"
+          ],
+          "timestamps": [
+            "2026-07-12T16:40:03"
+          ],
+          "file_hashes": [],
+          "commands": []
+        },
+        "evidence_completeness": 1.0
+      },
+      "threat_analysis": {
+        "alert_id": "TC-08-SUSPICIOUS-DNS",
+        "candidate_attack_types": [
+          {
+            "type": "suspicious_dns",
+            "mitre_technique": "T1071.004 (Application Layer Protocol: DNS)",
+            "match_score": 0.85
+          }
+        ],
+        "primary_classification": "suspicious_dns"
+      },
+      "response_recommendation": {
+        "alert_id": "TC-08-SUSPICIOUS-DNS",
+        "recommended_actions": [
+          {
+            "action": "Block suspicious IP",
+            "risk_tier": "low",
+            "justification": "Beaconing/DGA-like DNS pattern detected"
+          },
+          {
+            "action": "Review logs",
+            "risk_tier": "low",
+            "justification": "Confirm scope of DNS-based communication"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "final_report": {
+      "alert_id": "TC-09-AMBIGUOUS-EDGE-CASE",
+      "incident_summary": "Unclassified alert from generic_log, severity: low.",
+      "extracted_evidence": {
+        "ip_addresses": [],
+        "usernames": [],
+        "domains": [],
+        "timestamps": [
+          "2026-07-13T05:00:00"
+        ],
+        "file_hashes": [],
+        "commands": []
+      },
+      "possible_incident_type": "unknown",
+      "severity_level": "low",
+      "trust_score": 0.0,
+      "trust_breakdown": {
+        "evidence_quality": 0.0,
+        "agent_agreement": 0.0,
+        "pattern_match": 0.0,
+        "response_safety": 100.0,
+        "uncertainty_penalty": 21.65
+      },
+      "explanation": "Alert TC-09-AMBIGUOUS-EDGE-CASE was classified as 'unknown' with an initial triage confidence of 0.0. 1 evidence item(s) were extracted, giving an evidence completeness score of 0.0. No supported MITRE ATT&CK mapping was identified. Combining evidence quality, agent agreement, pattern match, and response safety, with a penalty of 21.65 applied for signal disagreement, the overall trust score is 0.0/100. Human approval is required: trust score below threshold.",
+      "recommended_actions": [
+        {
+          "action": "Notify analyst",
+          "risk_tier": "low",
+          "justification": "Alert type could not be confidently classified"
+        }
+      ],
+      "human_approval_required": true,
+      "approval_reason": "trust score below threshold"
+    },
+    "intermediate_results": {
+      "triage": {
+        "alert_id": "TC-09-AMBIGUOUS-EDGE-CASE",
+        "predicted_type": "unknown",
+        "initial_severity": "low",
+        "triage_confidence": 0.0,
+        "matched_keywords": []
+      },
+      "evidence": {
+        "alert_id": "TC-09-AMBIGUOUS-EDGE-CASE",
+        "extracted_evidence": {
+          "ip_addresses": [],
+          "usernames": [],
+          "domains": [],
+          "timestamps": [
+            "2026-07-13T05:00:00"
+          ],
+          "file_hashes": [],
+          "commands": []
+        },
+        "evidence_completeness": 0.0
+      },
+      "threat_analysis": {
+        "alert_id": "TC-09-AMBIGUOUS-EDGE-CASE",
+        "candidate_attack_types": [
+          {
+            "type": "unknown",
+            "mitre_technique": "N/A",
+            "match_score": 0.0
+          }
+        ],
+        "primary_classification": "unknown"
+      },
+      "response_recommendation": {
+        "alert_id": "TC-09-AMBIGUOUS-EDGE-CASE",
+        "recommended_actions": [
+          {
+            "action": "Notify analyst",
+            "risk_tier": "low",
+            "justification": "Alert type could not be confidently classified"
+          }
+        ]
+      }
+    }
+  }
+]
