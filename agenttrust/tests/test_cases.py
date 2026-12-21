@@ -37,7 +37,7 @@ TEST_CASES = [
         source="EDR",
         raw_text=(
             "Malware detected: trojan identified in downloaded file. "
-            "File hash: 5d41402abc4b2a76b9719d911017c592 flagged as ransomware "
+            "File hash: 0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef flagged as ransomware "
             "by signature engine. user=finance01"
         ),
         timestamp="2026-07-10T14:47:02",
@@ -46,9 +46,9 @@ TEST_CASES = [
         alert_id="TC-04-POWERSHELL",
         source="EDR",
         raw_text=(
-            "Suspicious PowerShell execution detected. "
-            "command=powershell.exe -enc JABzAGUAcgB2AGUAcgA= -EncodedCommand "
-            "Invoke-Expression used to download remote payload. user=svc_backup"
+            'Suspicious PowerShell execution detected. '
+            'command="powershell.exe -EncodedCommand JABzAGUAcgB2AGUAcgA=" '
+            'user=svc_backup. Encoded execution flagged for investigation.'
         ),
         timestamp="2026-07-10T22:10:55",
     ),
@@ -76,9 +76,10 @@ TEST_CASES = [
         alert_id="TC-07-PRIVILEGE-ESCALATION",
         source="EDR",
         raw_text=(
-            "Privilege escalation detected: user=tempuser added to administrators "
-            "group via sudo command=usermod -aG sudo tempuser without change "
-            "request record."
+            'Privilege escalation detected: user=tempuser '
+            'added to the Linux sudo group. '
+            'command="usermod -aG sudo tempuser" '
+            'No approved change request was recorded.'
         ),
         timestamp="2026-07-12T11:05:00",
     ),

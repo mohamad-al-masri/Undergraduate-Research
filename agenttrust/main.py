@@ -59,7 +59,7 @@ def main() -> None:
         )
 
     print("=" * 70)
-    print("SUMMARY TABLE (for report Chapter 8)")
+    print("DEVELOPMENT SCENARIOS - SUMMARY TABLE")
     print("=" * 70)
     header = f"{'Alert ID':<30} {'Predicted Type':<24} {'Severity':<10} {'Trust':<8} {'Approval?'}"
     print(header)

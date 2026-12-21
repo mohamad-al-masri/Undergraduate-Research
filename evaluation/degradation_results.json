@@ -1,0 +1,101 @@
+[
+  {
+    "alert_id": "TC-05-IMPOSSIBLE-TRAVEL",
+    "step": 0,
+    "description": "Original alert",
+    "predicted_type": "impossible_travel",
+    "evidence_completeness": 100.0,
+    "keyword_margin": 100.0,
+    "uncertainty_penalty": 0.0,
+    "trust_score": 100.0,
+    "human_approval_required": false
+  },
+  {
+    "alert_id": "TC-05-IMPOSSIBLE-TRAVEL",
+    "step": 1,
+    "description": "Remove IP addresses",
+    "predicted_type": "impossible_travel",
+    "evidence_completeness": 50.0,
+    "keyword_margin": 100.0,
+    "uncertainty_penalty": 12.5,
+    "trust_score": 57.5,
+    "human_approval_required": true
+  },
+  {
+    "alert_id": "TC-05-IMPOSSIBLE-TRAVEL",
+    "step": 2,
+    "description": "Remove username",
+    "predicted_type": "impossible_travel",
+    "evidence_completeness": 0.0,
+    "keyword_margin": 100.0,
+    "uncertainty_penalty": 25.0,
+    "trust_score": 15.0,
+    "human_approval_required": true
+  },
+  {
+    "alert_id": "TC-06-DATA-EXFILTRATION",
+    "step": 0,
+    "description": "Original alert",
+    "predicted_type": "data_exfiltration",
+    "evidence_completeness": 100.0,
+    "keyword_margin": 100.0,
+    "uncertainty_penalty": 0.0,
+    "trust_score": 100.0,
+    "human_approval_required": true
+  },
+  {
+    "alert_id": "TC-06-DATA-EXFILTRATION",
+    "step": 1,
+    "description": "Remove IP address",
+    "predicted_type": "data_exfiltration",
+    "evidence_completeness": 50.0,
+    "keyword_margin": 100.0,
+    "uncertainty_penalty": 12.5,
+    "trust_score": 57.5,
+    "human_approval_required": true
+  },
+  {
+    "alert_id": "TC-06-DATA-EXFILTRATION",
+    "step": 2,
+    "description": "Remove username",
+    "predicted_type": "data_exfiltration",
+    "evidence_completeness": 0.0,
+    "keyword_margin": 100.0,
+    "uncertainty_penalty": 25.0,
+    "trust_score": 15.0,
+    "human_approval_required": true
+  },
+  {
+    "alert_id": "TC-08-SUSPICIOUS-DNS",
+    "step": 0,
+    "description": "Original alert",
+    "predicted_type": "suspicious_dns",
+    "evidence_completeness": 100.0,
+    "keyword_margin": 75.0,
+    "uncertainty_penalty": 6.25,
+    "trust_score": 83.75,
+    "human_approval_required": true
+  },
+  {
+    "alert_id": "TC-08-SUSPICIOUS-DNS",
+    "step": 1,
+    "description": "Remove domain",
+    "predicted_type": "suspicious_dns",
+    "evidence_completeness": 50.0,
+    "keyword_margin": 75.0,
+    "uncertainty_penalty": 6.25,
+    "trust_score": 53.75,
+    "human_approval_required": true
+  },
+  {
+    "alert_id": "TC-08-SUSPICIOUS-DNS",
+    "step": 2,
+    "description": "Remove IP address",
+    "predicted_type": "suspicious_dns",
+    "evidence_completeness": 0.0,
+    "keyword_margin": 75.0,
+    "uncertainty_penalty": 18.75,
+    "trust_score": 11.25,
+    "human_approval_required": true
+  }
+]

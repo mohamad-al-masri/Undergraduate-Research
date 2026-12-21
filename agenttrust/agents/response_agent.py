@@ -16,7 +16,7 @@ from ..schemas import ACTION_CATALOGUE
 # Every action_name here MUST exist in schemas.ACTION_CATALOGUE.
 RESPONSE_PLAYBOOK: Dict[str, List[tuple[str, str]]] = {
     "ssh_bruteforce": [
-        ("Block suspicious IP", "Repeated failed logins from a single source IP"),
+        ("Block suspicious IP", "Potential SSH brute-force indicators require verification"),
         ("Force password reset", "Targeted account may be compromised"),
     ],
     "phishing": [
@@ -25,7 +25,7 @@ RESPONSE_PLAYBOOK: Dict[str, List[tuple[str, str]]] = {
     ],
     "malware": [
         ("Isolate host", "Malicious file detected; contain before spread"),
-        ("Escalate to SOC team", "Confirmed malware requires SOC-level triage"),
+        ("Escalate to SOC team", "Suspected malware requires SOC-level investigation"),
     ],
     "suspicious_powershell": [
         ("Isolate host", "Encoded/obfuscated command execution detected"),
@@ -36,7 +36,7 @@ RESPONSE_PLAYBOOK: Dict[str, List[tuple[str, str]]] = {
         ("Notify analyst", "Geographic anomaly requires human judgement"),
     ],
     "data_exfiltration": [
-        ("Isolate host", "Active outbound data transfer in progress"),
+        ("Isolate host", "Possible unauthorized data transfer requires investigation"),
         ("Escalate to SOC team", "Potential data breach requires immediate SOC response"),
     ],
     "privilege_escalation": [

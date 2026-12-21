@@ -1,0 +1,10 @@
+alert_id,step,description,predicted_type,evidence_completeness,keyword_margin,uncertainty_penalty,trust_score,human_approval_required
+TC-05-IMPOSSIBLE-TRAVEL,0,Original alert,impossible_travel,100.0,100.0,0.0,100.0,False
+TC-05-IMPOSSIBLE-TRAVEL,1,Remove IP addresses,impossible_travel,50.0,100.0,12.5,57.5,True
+TC-05-IMPOSSIBLE-TRAVEL,2,Remove username,impossible_travel,0.0,100.0,25.0,15.0,True
+TC-06-DATA-EXFILTRATION,0,Original alert,data_exfiltration,100.0,100.0,0.0,100.0,True
+TC-06-DATA-EXFILTRATION,1,Remove IP address,data_exfiltration,50.0,100.0,12.5,57.5,True
+TC-06-DATA-EXFILTRATION,2,Remove username,data_exfiltration,0.0,100.0,25.0,15.0,True
+TC-08-SUSPICIOUS-DNS,0,Original alert,suspicious_dns,100.0,75.0,6.25,83.75,True
+TC-08-SUSPICIOUS-DNS,1,Remove domain,suspicious_dns,50.0,75.0,6.25,53.75,True
+TC-08-SUSPICIOUS-DNS,2,Remove IP address,suspicious_dns,0.0,75.0,18.75,11.25,True

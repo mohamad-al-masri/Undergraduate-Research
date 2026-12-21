@@ -36,13 +36,13 @@ def new_alert(
 # makes the "defensive-only, closed action set" design constraint from
 # Phase 4 easy to point to directly in the report and in a code review.
 ACTION_CATALOGUE: Dict[str, str] = {
-    "Block suspicious IP": "low",
+    "Block suspicious IP": "high",
     "Force password reset": "medium",
     "Isolate host": "high",
     "Review logs": "low",
     "Notify analyst": "low",
     "Escalate to SOC team": "medium",
-    "Block sender domain": "low",
+    "Block sender domain": "high",
 }
 
 RISK_TIER_ORDER = {"low": 0, "medium": 1, "high": 2}

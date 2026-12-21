@@ -3,62 +3,62 @@
     "alert_id": "TC-01-SSH-BRUTEFORCE",
     "predicted_type": "ssh_bruteforce",
     "severity": "medium",
-    "trust_score": 85.34,
-    "human_approval_required": false
+    "trust_score": 83.75,
+    "human_approval_required": true
   },
   {
     "alert_id": "TC-02-PHISHING",
     "predicted_type": "phishing",
     "severity": "medium",
     "trust_score": 100.0,
-    "human_approval_required": false
+    "human_approval_required": true
   },
   {
     "alert_id": "TC-03-MALWARE",
     "predicted_type": "malware",
     "severity": "high",
-    "trust_score": 60.67,
+    "trust_score": 48.0,
     "human_approval_required": true
   },
   {
     "alert_id": "TC-04-POWERSHELL",
     "predicted_type": "suspicious_powershell",
     "severity": "high",
-    "trust_score": 70.68,
+    "trust_score": 67.5,
     "human_approval_required": true
   },
   {
     "alert_id": "TC-05-IMPOSSIBLE-TRAVEL",
     "predicted_type": "impossible_travel",
     "severity": "medium",
-    "trust_score": 85.34,
+    "trust_score": 100.0,
     "human_approval_required": false
   },
   {
     "alert_id": "TC-06-DATA-EXFILTRATION",
     "predicted_type": "data_exfiltration",
     "severity": "critical",
-    "trust_score": 70.68,
+    "trust_score": 100.0,
     "human_approval_required": true
   },
   {
     "alert_id": "TC-07-PRIVILEGE-ESCALATION",
     "predicted_type": "privilege_escalation",
     "severity": "high",
-    "trust_score": 64.75,
+    "trust_score": 61.0,
     "human_approval_required": true
   },
   {
     "alert_id": "TC-08-SUSPICIOUS-DNS",
     "predicted_type": "suspicious_dns",
     "severity": "medium",
-    "trust_score": 87.54,
-    "human_approval_required": false
+    "trust_score": 83.75,
+    "human_approval_required": true
   },
   {
     "alert_id": "TC-09-AMBIGUOUS-EDGE-CASE",
     "predicted_type": "unknown",
-    "severity": "low",
+    "severity": "undetermined",
     "trust_score": 0.0,
     "human_approval_required": true
   }

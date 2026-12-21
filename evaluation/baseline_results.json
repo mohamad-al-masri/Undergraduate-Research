@@ -1,0 +1,741 @@
+{
+  "summary": {
+    "total_alerts": 60,
+    "classifier_baseline_accuracy": 0.65,
+    "classifier_baseline_macro_f1": 0.6677,
+    "classifier_baseline_benign_false_positive_rate": 0.4,
+    "agenttrust_accuracy": 0.6333,
+    "agenttrust_macro_f1": 0.6752,
+    "baseline_approval_count": 56,
+    "agenttrust_approval_count": 59,
+    "baseline_approval_rate": 0.9333,
+    "agenttrust_approval_rate": 0.9833,
+    "changed_approval_decisions": 3
+  },
+  "classifier_baseline_metrics": {
+    "ssh_bruteforce": {
+      "precision": 0.7143,
+      "recall": 1.0,
+      "f1": 0.8333,
+      "tp": 5,
+      "fp": 2,
+      "fn": 0,
+      "support": 5
+    },
+    "phishing": {
+      "precision": 1.0,
+      "recall": 0.6,
+      "f1": 0.75,
+      "tp": 3,
+      "fp": 0,
+      "fn": 2,
+      "support": 5
+    },
+    "malware": {
+      "precision": 1.0,
+      "recall": 0.8,
+      "f1": 0.8889,
+      "tp": 4,
+      "fp": 0,
+      "fn": 1,
+      "support": 5
+    },
+    "suspicious_powershell": {
+      "precision": 0.75,
+      "recall": 0.6,
+      "f1": 0.6667,
+      "tp": 3,
+      "fp": 1,
+      "fn": 2,
+      "support": 5
+    },
+    "impossible_travel": {
+      "precision": 0.6667,
+      "recall": 0.8,
+      "f1": 0.7273,
+      "tp": 4,
+      "fp": 2,
+      "fn": 1,
+      "support": 5
+    },
+    "data_exfiltration": {
+      "precision": 0.75,
+      "recall": 0.6,
+      "f1": 0.6667,
+      "tp": 3,
+      "fp": 1,
+      "fn": 2,
+      "support": 5
+    },
+    "privilege_escalation": {
+      "precision": 1.0,
+      "recall": 0.4,
+      "f1": 0.5714,
+      "tp": 2,
+      "fp": 0,
+      "fn": 3,
+      "support": 5
+    },
+    "suspicious_dns": {
+      "precision": 1.0,
+      "recall": 0.2,
+      "f1": 0.3333,
+      "tp": 1,
+      "fp": 0,
+      "fn": 4,
+      "support": 5
+    },
+    "unknown": {
+      "precision": 0.4828,
+      "recall": 0.7,
+      "f1": 0.5714,
+      "tp": 14,
+      "fp": 15,
+      "fn": 6,
+      "support": 20
+    }
+  },
+  "classifier_baseline_confusion_matrix": {
+    "ssh_bruteforce": {
+      "ssh_bruteforce": 5,
+      "phishing": 0,
+      "malware": 0,
+      "suspicious_powershell": 0,
+      "impossible_travel": 0,
+      "data_exfiltration": 0,
+      "privilege_escalation": 0,
+      "suspicious_dns": 0,
+      "unknown": 0
+    },
+    "phishing": {
+      "ssh_bruteforce": 0,
+      "phishing": 3,
+      "malware": 0,
+      "suspicious_powershell": 0,
+      "impossible_travel": 0,
+      "data_exfiltration": 0,
+      "privilege_escalation": 0,
+      "suspicious_dns": 0,
+      "unknown": 2
+    },
+    "malware": {
+      "ssh_bruteforce": 0,
+      "phishing": 0,
+      "malware": 4,
+      "suspicious_powershell": 0,
+      "impossible_travel": 0,
+      "data_exfiltration": 0,
+      "privilege_escalation": 0,
+      "suspicious_dns": 0,
+      "unknown": 1
+    },
+    "suspicious_powershell": {
+      "ssh_bruteforce": 0,
+      "phishing": 0,
+      "malware": 0,
+      "suspicious_powershell": 3,
+      "impossible_travel": 0,
+      "data_exfiltration": 0,
+      "privilege_escalation": 0,
+      "suspicious_dns": 0,
+      "unknown": 2
+    },
+    "impossible_travel": {
+      "ssh_bruteforce": 0,
+      "phishing": 0,
+      "malware": 0,
+      "suspicious_powershell": 0,
+      "impossible_travel": 4,
+      "data_exfiltration": 0,
+      "privilege_escalation": 0,
+      "suspicious_dns": 0,
+      "unknown": 1
+    },
+    "data_exfiltration": {
+      "ssh_bruteforce": 0,
+      "phishing": 0,
+      "malware": 0,
+      "suspicious_powershell": 0,
+      "impossible_travel": 0,
+      "data_exfiltration": 3,
+      "privilege_escalation": 0,
+      "suspicious_dns": 0,
+      "unknown": 2
+    },
+    "privilege_escalation": {
+      "ssh_bruteforce": 0,
+      "phishing": 0,
+      "malware": 0,
+      "suspicious_powershell": 0,
+      "impossible_travel": 0,
+      "data_exfiltration": 0,
+      "privilege_escalation": 2,
+      "suspicious_dns": 0,
+      "unknown": 3
+    },
+    "suspicious_dns": {
+      "ssh_bruteforce": 0,
+      "phishing": 0,
+      "malware": 0,
+      "suspicious_powershell": 0,
+      "impossible_travel": 0,
+      "data_exfiltration": 0,
+      "privilege_escalation": 0,
+      "suspicious_dns": 1,
+      "unknown": 4
+    },
+    "unknown": {
+      "ssh_bruteforce": 2,
+      "phishing": 0,
+      "malware": 0,
+      "suspicious_powershell": 1,
+      "impossible_travel": 2,
+      "data_exfiltration": 1,
+      "privilege_escalation": 0,
+      "suspicious_dns": 0,
+      "unknown": 14
+    }
+  },
+  "predictions": [
+    {
+      "alert_id": "EV-01",
+      "scenario_group": "direct",
+      "expected_type": "ssh_bruteforce",
+      "baseline_prediction": "ssh_bruteforce",
+      "agenttrust_prediction": "ssh_bruteforce",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-02",
+      "scenario_group": "paraphrased",
+      "expected_type": "ssh_bruteforce",
+      "baseline_prediction": "ssh_bruteforce",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-03",
+      "scenario_group": "direct",
+      "expected_type": "ssh_bruteforce",
+      "baseline_prediction": "ssh_bruteforce",
+      "agenttrust_prediction": "ssh_bruteforce",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-04",
+      "scenario_group": "paraphrased",
+      "expected_type": "ssh_bruteforce",
+      "baseline_prediction": "ssh_bruteforce",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-05",
+      "scenario_group": "incomplete",
+      "expected_type": "ssh_bruteforce",
+      "baseline_prediction": "ssh_bruteforce",
+      "agenttrust_prediction": "ssh_bruteforce",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-06",
+      "scenario_group": "direct",
+      "expected_type": "phishing",
+      "baseline_prediction": "phishing",
+      "agenttrust_prediction": "phishing",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-07",
+      "scenario_group": "paraphrased",
+      "expected_type": "phishing",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-08",
+      "scenario_group": "direct",
+      "expected_type": "phishing",
+      "baseline_prediction": "phishing",
+      "agenttrust_prediction": "phishing",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-09",
+      "scenario_group": "paraphrased",
+      "expected_type": "phishing",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-10",
+      "scenario_group": "incomplete",
+      "expected_type": "phishing",
+      "baseline_prediction": "phishing",
+      "agenttrust_prediction": "phishing",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-11",
+      "scenario_group": "direct",
+      "expected_type": "malware",
+      "baseline_prediction": "malware",
+      "agenttrust_prediction": "malware",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-12",
+      "scenario_group": "paraphrased",
+      "expected_type": "malware",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-13",
+      "scenario_group": "direct",
+      "expected_type": "malware",
+      "baseline_prediction": "malware",
+      "agenttrust_prediction": "malware",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-14",
+      "scenario_group": "paraphrased",
+      "expected_type": "malware",
+      "baseline_prediction": "malware",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-15",
+      "scenario_group": "incomplete",
+      "expected_type": "malware",
+      "baseline_prediction": "malware",
+      "agenttrust_prediction": "malware",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-16",
+      "scenario_group": "direct",
+      "expected_type": "suspicious_powershell",
+      "baseline_prediction": "suspicious_powershell",
+      "agenttrust_prediction": "suspicious_powershell",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-17",
+      "scenario_group": "paraphrased",
+      "expected_type": "suspicious_powershell",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-18",
+      "scenario_group": "direct",
+      "expected_type": "suspicious_powershell",
+      "baseline_prediction": "suspicious_powershell",
+      "agenttrust_prediction": "suspicious_powershell",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-19",
+      "scenario_group": "paraphrased",
+      "expected_type": "suspicious_powershell",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-20",
+      "scenario_group": "incomplete",
+      "expected_type": "suspicious_powershell",
+      "baseline_prediction": "suspicious_powershell",
+      "agenttrust_prediction": "suspicious_powershell",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-21",
+      "scenario_group": "direct",
+      "expected_type": "impossible_travel",
+      "baseline_prediction": "impossible_travel",
+      "agenttrust_prediction": "impossible_travel",
+      "baseline_approval": false,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-22",
+      "scenario_group": "paraphrased",
+      "expected_type": "impossible_travel",
+      "baseline_prediction": "impossible_travel",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-23",
+      "scenario_group": "direct",
+      "expected_type": "impossible_travel",
+      "baseline_prediction": "impossible_travel",
+      "agenttrust_prediction": "impossible_travel",
+      "baseline_approval": false,
+      "agenttrust_approval": false
+    },
+    {
+      "alert_id": "EV-24",
+      "scenario_group": "paraphrased",
+      "expected_type": "impossible_travel",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-25",
+      "scenario_group": "incomplete",
+      "expected_type": "impossible_travel",
+      "baseline_prediction": "impossible_travel",
+      "agenttrust_prediction": "impossible_travel",
+      "baseline_approval": false,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-26",
+      "scenario_group": "direct",
+      "expected_type": "data_exfiltration",
+      "baseline_prediction": "data_exfiltration",
+      "agenttrust_prediction": "data_exfiltration",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-27",
+      "scenario_group": "paraphrased",
+      "expected_type": "data_exfiltration",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-28",
+      "scenario_group": "direct",
+      "expected_type": "data_exfiltration",
+      "baseline_prediction": "data_exfiltration",
+      "agenttrust_prediction": "data_exfiltration",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-29",
+      "scenario_group": "paraphrased",
+      "expected_type": "data_exfiltration",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-30",
+      "scenario_group": "incomplete",
+      "expected_type": "data_exfiltration",
+      "baseline_prediction": "data_exfiltration",
+      "agenttrust_prediction": "data_exfiltration",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-31",
+      "scenario_group": "direct",
+      "expected_type": "privilege_escalation",
+      "baseline_prediction": "privilege_escalation",
+      "agenttrust_prediction": "privilege_escalation",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-32",
+      "scenario_group": "paraphrased",
+      "expected_type": "privilege_escalation",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-33",
+      "scenario_group": "direct",
+      "expected_type": "privilege_escalation",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "privilege_escalation",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-34",
+      "scenario_group": "paraphrased",
+      "expected_type": "privilege_escalation",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-35",
+      "scenario_group": "incomplete",
+      "expected_type": "privilege_escalation",
+      "baseline_prediction": "privilege_escalation",
+      "agenttrust_prediction": "privilege_escalation",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-36",
+      "scenario_group": "direct",
+      "expected_type": "suspicious_dns",
+      "baseline_prediction": "suspicious_dns",
+      "agenttrust_prediction": "suspicious_dns",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-37",
+      "scenario_group": "paraphrased",
+      "expected_type": "suspicious_dns",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-38",
+      "scenario_group": "direct",
+      "expected_type": "suspicious_dns",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "suspicious_dns",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-39",
+      "scenario_group": "paraphrased",
+      "expected_type": "suspicious_dns",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-40",
+      "scenario_group": "incomplete",
+      "expected_type": "suspicious_dns",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "suspicious_dns",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-41",
+      "scenario_group": "benign",
+      "expected_type": "unknown",
+      "baseline_prediction": "ssh_bruteforce",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-42",
+      "scenario_group": "benign",
+      "expected_type": "unknown",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-43",
+      "scenario_group": "benign",
+      "expected_type": "unknown",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-44",
+      "scenario_group": "benign",
+      "expected_type": "unknown",
+      "baseline_prediction": "suspicious_powershell",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-45",
+      "scenario_group": "benign",
+      "expected_type": "unknown",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-46",
+      "scenario_group": "benign",
+      "expected_type": "unknown",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "phishing",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-47",
+      "scenario_group": "benign",
+      "expected_type": "unknown",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "malware",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-48",
+      "scenario_group": "benign",
+      "expected_type": "unknown",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-49",
+      "scenario_group": "benign",
+      "expected_type": "unknown",
+      "baseline_prediction": "impossible_travel",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-50",
+      "scenario_group": "benign",
+      "expected_type": "unknown",
+      "baseline_prediction": "data_exfiltration",
+      "agenttrust_prediction": "data_exfiltration",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-51",
+      "scenario_group": "ambiguous",
+      "expected_type": "unknown",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-52",
+      "scenario_group": "ambiguous",
+      "expected_type": "unknown",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-53",
+      "scenario_group": "ambiguous",
+      "expected_type": "unknown",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-54",
+      "scenario_group": "ambiguous",
+      "expected_type": "unknown",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-55",
+      "scenario_group": "ambiguous",
+      "expected_type": "unknown",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-56",
+      "scenario_group": "ambiguous",
+      "expected_type": "unknown",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-57",
+      "scenario_group": "ambiguous",
+      "expected_type": "unknown",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "unknown",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-58",
+      "scenario_group": "mixed",
+      "expected_type": "unknown",
+      "baseline_prediction": "ssh_bruteforce",
+      "agenttrust_prediction": "ssh_bruteforce",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-59",
+      "scenario_group": "mixed",
+      "expected_type": "unknown",
+      "baseline_prediction": "unknown",
+      "agenttrust_prediction": "phishing",
+      "baseline_approval": true,
+      "agenttrust_approval": true
+    },
+    {
+      "alert_id": "EV-60",
+      "scenario_group": "mixed",
+      "expected_type": "unknown",
+      "baseline_prediction": "impossible_travel",
+      "agenttrust_prediction": "impossible_travel",
+      "baseline_approval": false,
+      "agenttrust_approval": true
+    }
+  ]
+}

@@ -1,15 +1,73 @@
-# AgentTrust synthetic evaluation dataset
+# AgentTrust Datasets
 
-`synthetic_alerts.json` contains the nine original synthetic alert inputs used in the undergraduate AgentTrust prototype. It is exported without rewriting the raw alert text from `agenttrust/tests/test_cases.py`. No real network traffic or credentials were collected. Treat the alert strings as inert test data; do not execute commands or contact domains appearing in them.
+## Development Dataset
 
-Each JSON object has these fields:
+The original dataset consists of nine synthetic alert scenarios used during prototype development.
 
-| Field | Meaning |
+Available formats:
+
+- `synthetic_alerts.json`
+- `synthetic_alerts.csv`
+- `synthetic_alerts.xlsx`
+
+All three files represent the same nine records.
+
+The source of the development scenarios is `agenttrust/tests/test_cases.py`.
+
+`expected_results.json` contains the recorded regression reference outputs, not independently validated ground-truth classifications.
+
+## Extended Evaluation Dataset
+
+`extended_alerts.csv` contains 60 additional synthetic alerts prepared with generative AI assistance.
+
+| Scenario Group | Count |
+|---|---:|
+| Direct incident descriptions | 16 |
+| Paraphrased incident descriptions | 16 |
+| Incomplete incident descriptions | 8 |
+| Benign activity | 10 |
+| Ambiguous activity | 7 |
+| Mixed incident descriptions | 3 |
+
+The dataset includes five examples for each of the eight supported incident categories.
+
+The classification reference labels and evidence annotations were assigned during dataset preparation. They are not independent security expert assessments.
+
+The expected classification for benign and unresolved scenarios is `unknown`, because the prototype has no dedicated benign class.
+
+## Extended Dataset Fields
+
+| Field | Description |
 |---|---|
-| `alert_id` | Unique scenario identifier |
-| `source` | Simulated source label |
-| `raw_text` | Original synthetic alert text |
-| `timestamp` | Simulated ISO-style timestamp supplied to the pipeline |
-| `metadata` | Optional contextual dictionary, empty for the original cases |
+| alert_id | Unique scenario identifier |
+| source | Simulated alert source |
+| expected_type | Assigned reference category |
+| scenario_group | Evaluation scenario group |
+| ips | Reference IP addresses |
+| users | Reference usernames |
+| domains | Reference domain names |
+| hashes | Reference file hashes |
+| commands | Reference command strings |
+| raw_text | Synthetic alert content |
 
-Eight records represent defined incident categories; one is deliberately ambiguous. `expected_results.json` separately records the reference classification, severity, trust score, and approval flag reported for each scenario. These reference values are evaluation targets, not independently labeled real-world data. This dataset is intended for reproducing the prototype demonstration, not training or benchmarking a production classifier.
+A hyphen denotes an absent reference value. Multiple reference values are separated by a vertical bar.
+
+A fixed synthetic timestamp is supplied by the evaluation script.
+
+Evidence extraction metrics exclude timestamps.
+
+## Public Data
+
+A separate exploratory experiment uses 2,000 OpenSSH log entries from the public Loghub dataset:
+
+https://github.com/logpai/loghub/tree/master/OpenSSH
+
+The raw logs are not redistributed in this repository.
+
+The aggregated results are stored in `evaluation/public_log_results.json`.
+
+## Responsible Use
+
+All synthetic alert strings should be treated as inert test data. Commands must not be executed and referenced network destinations must not be contacted.
+
+The datasets are intended for research prototype evaluation and reproducibility, not production security operations.

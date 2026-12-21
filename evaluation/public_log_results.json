@@ -1,0 +1,18 @@
+{
+  "dataset": "Loghub OpenSSH_2k",
+  "source_url": "https://github.com/logpai/loghub/tree/master/OpenSSH",
+  "sha256": "1e4912727fa88245113d41b16a0cd25ceadba7f931e1c406542885b91254264f",
+  "total_log_entries": 2000,
+  "classification_counts": {
+    "unknown": 743,
+    "ssh_bruteforce": 1257
+  },
+  "mean_trust_score": 24.93,
+  "minimum_trust_score": 0.0,
+  "maximum_trust_score": 51.25,
+  "approval_count": 2000,
+  "approval_rate": 1.0,
+  "high_risk_count": 1257,
+  "timestamp_note": "Fixed placeholder metadata timestamp.",
+  "limitation": "Unlabelled raw log entries, not complete SOC alerts. Classification accuracy cannot be established."
+}

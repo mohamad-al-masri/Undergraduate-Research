@@ -18,21 +18,24 @@ DOMAIN_PATTERN = re.compile(r"\b(?:[a-zA-Z0-9-]+\.)+(?:com|net|org|io|ru|cn|xyz|
 HASH_PATTERN = re.compile(r"\b[a-fA-F0-9]{32}\b|\b[a-fA-F0-9]{64}\b")  # MD5 or SHA-256
 TIMESTAMP_PATTERN = re.compile(r"\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}")
 USERNAME_PATTERN = re.compile(r"user[=:]\s*([a-zA-Z0-9_.\-]+)", re.IGNORECASE)
-COMMAND_PATTERN = re.compile(r"command[=:]\s*(.+)", re.IGNORECASE)
+COMMAND_PATTERN = re.compile(
+    r'\bcommand[=:]\s*"([^"\r\n]+)"',
+    re.IGNORECASE,
+)
 
-# Which evidence fields are "expected" for each incident type. Used to
-# compute evidence_completeness: how many of the expected fields were
-# actually found, as a fraction. This score feeds directly into the
-# trust score's Evidence Quality (E) term.
+# Expected diagnostic evidence fields per incident type.
+# Evidence completeness measures field presence, not accuracy.
+# Timestamps are excluded because they are always available
+# from alert metadata.
 EXPECTED_FIELDS: Dict[str, List[str]] = {
-    "ssh_bruteforce": ["ip_addresses", "usernames", "timestamps"],
-    "phishing": ["domains", "timestamps"],
-    "malware": ["file_hashes", "timestamps"],
-    "suspicious_powershell": ["commands", "usernames", "timestamps"],
-    "impossible_travel": ["ip_addresses", "usernames", "timestamps"],
-    "data_exfiltration": ["ip_addresses", "usernames", "timestamps"],
-    "privilege_escalation": ["usernames", "commands", "timestamps"],
-    "suspicious_dns": ["domains", "ip_addresses", "timestamps"],
+    "ssh_bruteforce": ["ip_addresses", "usernames"],
+    "phishing": ["domains"],
+    "malware": ["file_hashes"],
+    "suspicious_powershell": ["commands", "usernames"],
+    "impossible_travel": ["ip_addresses", "usernames"],
+    "data_exfiltration": ["ip_addresses", "usernames"],
+    "privilege_escalation": ["usernames", "commands"],
+    "suspicious_dns": ["domains", "ip_addresses"],
     "unknown": [],
 }
 
