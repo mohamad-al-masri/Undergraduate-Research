@@ -49,7 +49,7 @@ Response Recommendation and Trust Evaluation:
 - Generated and validated the summary and full JSON evaluation results.
 - Prepared the main repository documentation.
 
-Both authors contributed their respective components to the shared GitHub repository.
+Both authors contributed their respective components to the shared GitHub repository and collaborated on the research design, literature review, report preparation, and final revision.
 
 ## Requirements
 
@@ -248,7 +248,7 @@ These results are limited to the nine synthetic cybersecurity scenarios and do n
 
 The evaluation dataset contains nine purpose-built synthetic cybersecurity alert records constructed specifically for this research. No live network traffic, personal information, or real credentials were collected.
 
-The dataset is available in JSON, CSV, and Excel formats to facilitate inspection, accessibility, and reproducibility, as referenced in Section 10.4 of the accompanying research paper.
+The dataset is available in JSON, CSV, and Excel formats to facilitate inspection, accessibility, and reproducibility, as described in the Data Availability Statement of the accompanying research paper.
 
 ### Dataset Repository
 
